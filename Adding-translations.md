@@ -18,7 +18,7 @@ Host *
 
 Host github.com
         Hostname github.com
-        User YOUR-LOCAL-LINUX-USERNAME-LIKE-HOME-USERNAME
+        User YOUR-LOCAL-LINUX-USERNAME
         IdentityFile ~/.ssh/id_YOUR-PRIVATE-KEY-NAME
 ```
 Save and Exit with Ctrl-o Enter Ctrl-x Enter
