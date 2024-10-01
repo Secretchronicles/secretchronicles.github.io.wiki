@@ -1,3 +1,5 @@
+# NEW DOCS about addint translations
+
 1. If there is not your new translation langauge, add issue to https://github.com/Secretchronicles/secretchronicles.github.io/issues about copying English directory en to some new language directory.
 2. Register and login to GitHub
 3. At https://github.com/Secretchronicles/secretchronicles.github.io , click button `Fork` to to fork to your GitHub account.
