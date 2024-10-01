@@ -21,7 +21,6 @@ Host github.com
         User YOUR-LOCAL-LINUX-USERNAME-LIKE-HOME-USERNAME
         IdentityFile ~/.ssh/id_YOUR-PRIVATE-KEY-NAME
 ```
-```
 Save and Exit with Ctrl-o Enter Ctrl-x Enter
 
 If you do not have ssh key, create it:
