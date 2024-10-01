@@ -1,4 +1,6 @@
-1. Install git and configure it. Change all that have BIG CHARACTERS
+## 1. Install git and configure it
+
+Change all below that have BIG CHARACTERS.
 
 ```
 sudo apt -y install git
@@ -8,10 +10,24 @@ git config --global user.name "YOUR-FIRST-NAME YOUR-LAST-NAME"
 git config --global user.email YOUR-GITHUB-EMAIL-ADDRESS
 
 git config --global push.default simple
-
-nano .ssh/config
 ```
+
+## 2. Create SSH key and add to GitHub
+
+If you do not have ssh key, create it at your Linux terminal:
+```
+ssh-keygen
+```
+And press Enter about 3 times, until you have private key at `~/.ssh/id_SOMETHING` and public key at `~/.ssh/id_SOMETHING.pub`
+
+Add SSH public key `.pub` to your github account to https://github.com/settings/keys
+
 There add your User (GitHub username) and IdentityFile (Your ssh private key. Not public key that has .pub). For indentation, use one tab.
+
+## 3. Edit SSH config
+
+Edit file `
+
 ```
 Host *
         IdentitiesOnly=yes
@@ -23,13 +39,6 @@ Host github.com
 ```
 Save and Exit with Ctrl-o Enter Ctrl-x Enter
 
-If you do not have ssh key, create it:
-```
-ssh-keygen
-```
-And press Enter about 3 times, until you have private key at `~/.ssh/id_SOMETHING` and public key at `~/.ssh/id_SOMETHING.pub`
-
-Add SSH public key `.pub` to your github account to https://github.com/settings/keys
 
 ### 2. Create fork
 
